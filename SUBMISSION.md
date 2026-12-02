@@ -1,7 +1,8 @@
-# ML Inference API Project – [Farid Hasan]
+# ML Inference API Project – [Md. Farid Hasan]
 
 **GitHub Repository:**
-https://github.com/faridhasan2020/Iris Flower Classification API
+https://github.com/faridhasan2020/Iris-Flower-Classification-API.git
+
 
 **Model Used:**
 Scikit-learn pipeline (StandardScaler + Logistic Regression) trained on the Iris dataset.
